@@ -1,0 +1,11 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.fab-item {
+      transition: all 0.2s ease;
+    }
+    
+    .fab-item:hover {
+      transform: translateX(-4px);
+    }

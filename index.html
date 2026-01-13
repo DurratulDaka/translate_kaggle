@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 900,
+      once: true,
+    });
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+  <title>Dokumentasi Kaggle</title>
+</head>
+
+<body class="min-h-screen
+  bg-[linear-gradient(to_bottom,#A8E6CE,#DCEDC2,#FFD3B5,#FFAAA6,#FF8C94)]">
+
+
+  <section id="hero" class="py-16 sm:py-20" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="bg-white/70
+            border border-black/10 rounded-2xl shadow-lg p-8 md:p-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div>
+            <div class="flex items-center gap-3">
+              <h1 class="font-semibold text-4xl font-semibold tracking-tight text-slate-800 mb-3">Dokumentasi Materi Python & Sql From
+                <b class="text-blue-600">Kaggle</b>
+              </h1>
+            </div>
+            <p class="text-slate-600 mb-6">Ini adalah web dokumentasi dan tejermahan pembelajaran dari Kaggle yaitu materi Python & SQL Intro.
+            </p>
+            <div class="flex gap-3">
+              <a href="#kaggle"
+                class="inline-flex items-center px-4 py-2 rounded-md border-2 border-gray-200 text-sm text-slate-700 shadow-md hover:bg-gray-50">Apa
+                itu Kaggle?</a>
+              <a href="#materi"
+                class="inline-flex items-center px-4 py-2 rounded-md border-2 border-gray-200 text-sm text-slate-700 shadow-md hover:bg-gray-50">Lihat
+                Materi</a>
+              <a href="#certificates"
+                class="inline-flex items-center px-4 py-2 rounded-md border-2 border-gray-200 text-sm text-slate-700 shadow-md hover:bg-gray-50">Lihat
+                Sertifikat</a>
+            </div>
+          </div>
+          <div class="order-first md:order-last flex justify-center">
+            <div
+              class="w-full max-w-sm border-2 border-solid border-gray-300 bg-gradient-to-br from-white/100 to-white/50 rounded-xl p-4 shadow-sm">
+              <div
+                class="h-40 rounded-md bg-gradient-to-t from-slate-100 to-white flex items-center justify-center text-slate-400">
+                <img src="kagle.webp" data-aos="zoom-in"
+                  data-aos-delay="200">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container mx-auto px-4 py-8">
+
+    <section id="kaggle" class="mb-26" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="bg-white/70
+            border border-black/10 rounded-2xl shadow-lg p-8 md:p-12">
+          <div class="flex justify-center mb-4">
+            <img src="kaggle.png" class="w-74" data-aos="zoom-in"
+              data-aos-delay="200">
+          </div>
+          <div id="accordion-collapse" data-accordion="collapse"
+            class="rounded-md border border-default overflow-hidden">
+            <h2 class="my-2" id="accordion-collapse-heading-1">
+              <button type="button"
+                class="flex items-center justify-between w-full p-5 font-medium bg-gray-700 rounded-md rtl:text-right text-body rounded-t-base border border-t-0 border-x-0 border-b-default hover:text-heading gap-3"
+                data-accordion-target="#accordion-collapse-body-1" aria-expanded="true"
+                aria-controls="accordion-collapse-body-1">
+                <span>Apa itu Kaggle?</span>
+                <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="m5 15 7-7 7 7" />
+                </svg>
+              </button>
+            </h2>
+            <div id="accordion-collapse-body-1" class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-1">
+              <div class="p-4 md:p-5">
+                <p class="mb-2 text-body">Kaggle.com adalah platform komunitas online yang menjadi rumah bagi para
+                  praktisi data science dan machine learning dari seluruh dunia. Di sana, pengguna bisa mengikuti
+                  kompetisi data science, mengakses berbagai dataset publik, berkolaborasi, serta belajar dari tutorial
+                  dan kursus gratis yang disediakan. Selain sebagai tempat berkompetisi, Kaggle juga berfungsi sebagai
+                  sarana belajar dan berbagi ilmu dalam bidang data science dan machine learning secara gratis bagi
+                  pemula hingga profesional.</p>
+              </div>
+            </div>
+
+            <h2 class="my-2" id="accordion-collapse-heading-2">
+              <button type="button"
+                class="flex items-center justify-between w-full p-5 font-medium font-medium bg-gray-700 rounded-md rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-2" aria-expanded="false"
+                aria-controls="accordion-collapse-body-2">
+                <span>Fitur utama Kaggle apa saja?</span>
+                <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="m5 15 7-7 7 7" />
+                </svg>
+              </button>
+            </h2>
+            <div id="accordion-collapse-body-2" class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-2">
+              <div class="p-4 md:p-5">
+                <ul class="list-disc list-inside">
+                  <li class="mb-2 text-body">Kompetisi Data Science</li>
+                  <li class="mb-2 text-body">Dataset Publik</li>
+                  <li class="mb-2 text-body">Notebook Interaktif</li>
+                  <li class="mb-2 text-body">Forum Komunitas</li>
+                  <li class="mb-2 text-body">Integrasi dengan Perpustakaan ML</li>
+                </ul>
+              </div>
+            </div>
+
+            <h2 class="my-2" id="accordion-collapse-heading-3">
+              <button type="button"
+                class="flex items-center justify-between w-full p-5 font-medium font-medium bg-gray-700 rounded-md rtl:text-right text-body hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-3" aria-expanded="false"
+                aria-controls="accordion-collapse-body-3">
+                <span>Apa yang bisa dipelajari di Kaggle?</span>
+                <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="m5 15 7-7 7 7" />
+                </svg>
+              </button>
+            </h2>
+            <div id="accordion-collapse-body-3" class="hidden" aria-labelledby="accordion-collapse-heading-3">
+              <div class="p-4 md:p-5 border border-t-default border-b-0 border-x-0">
+                <ul class="ps-5 text-body list-disc">
+                  <li>Pemrograman Python khusus untuk data science.</li>
+                  <li>Teknik machine learning dari yang dasar hingga tingkat menengah.</li>
+                  <li>Pengolahan dan visualisasi data menggunakan tools seperti Pandas dan SQL.</li>
+                  <li>Feature engineering untuk meningkatkan kualitas model.</li>
+                  <li>Deep learning dengan TensorFlow dan Keras.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="python" class="mb-26" data-aos="fade-up" data-aos-delay="400">
+      <div class="max-w-6xl mx-auto px-6">
+
+        <div class="relative pl-8 bg-white/70
+            border border-black/10 rounded-2xl shadow-lg p-8 md:p-12">
+          <div class="flex justify-center mb-4">
+            <img src="python.png" class="w-74">
+          </div>
+          <div id="timeline-accordion" data-accordion="collapse" class="space-y-8">
+
+            <div class="relative ">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-1" aria-expanded="false" aria-controls="timeline-item-1">
+                <div class="flex items-center justify-between gap-4">
+                  <h2 class="text-lg font-semibold text-slate-900 my-2">Pengenalan Python</h2>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-1"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm leading-relaxed space-y-2">
+
+                <p class="font-semibold text-slate-900">📌 Pengenalan Dasar Python</p>
+                <p>Python adalah bahasa pemrograman serbaguna yang sederhana, mudah dibaca, dan banyak dipakai dalam
+                  dunia
+                  <span class="font-semibold">data science, AI, dan machine learning</span>.
+                </p>
+
+                <p class="font-semibold text-slate-900">🧱 1. Syntax & Variable</p>
+                <p>Variable dibuat dengan tanda <code>=</code> tanpa perlu deklarasi tipe data. Contoh:
+                  <br><code>spam_amount = 0</code>
+                </p>
+
+                <p class="font-semibold text-slate-900">🖨 2. Print (Menampilkan Output)</p>
+                <p>Menggunakan fungsi:
+                  <br><code>print(spam_amount)</code>
+                </p>
+
+                <p class="font-semibold text-slate-900">➕ 3. Operator Aritmatika</p>
+                <ul class="list-disc pl-6 space-y-1">
+                  <li><code>+</code> penjumlahan</li>
+                  <li><code>-</code> pengurangan</li>
+                  <li><code>*</code> perkalian</li>
+                  <li><code>/</code> pembagian (hasil float)</li>
+                  <li><code>//</code> pembagian pembulatan ke bawah</li>
+                  <li><code>%</code> sisa hasil bagi</li>
+                  <li><code>**</code> pangkat</li>
+                </ul>
+
+                <p class="font-semibold text-slate-900">🔁 4. Operator untuk String</p>
+                <p>Python bisa mengulang string dengan operator perkalian:
+                  <br><code>"Spam " * 4</code> ➜ menghasilkan <code>Spam Spam Spam Spam</code>
+                </p>
+
+                <p class="font-semibold text-slate-900">🔍 5. Pengecekan Tipe Data</p>
+                <p>Menggunakan <code>type()</code>:
+                  <br><code>type(3) → int</code> &nbsp; | &nbsp; <code>type(3.5) → float</code>
+                </p>
+
+                <p class="font-semibold text-slate-900">⚡ 6. Fungsi Angka yang Sering Digunakan</p>
+                <ul class="list-disc pl-6 space-y-1">
+                  <li><code>min()</code> → nilai terkecil</li>
+                  <li><code>max()</code> → nilai terbesar</li>
+                  <li><code>abs()</code> → nilai absolut</li>
+                  <li><code>int()</code> & <code>float()</code> → konversi tipe angka</li>
+                </ul>
+
+                <p class="pt-1 italic text-slate-600">Kesimpulan: Python mudah dibaca, fleksibel, dan sangat cocok
+                  sebagai
+                  fondasi untuk data science.</p>
+              </div>
+            </div>
+
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-2" aria-expanded="false" aria-controls="timeline-item-2">
+                <div class="flex items-center justify-between gap-4">
+                  <h2 class="text-lg font-semibold text-slate-900 my-2">Fungsi (Functions) pada Python</h2>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-2"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm leading-relaxed space-y-2">
+
+                <p class="font-semibold text-slate-900">📌 Apa itu Fungsi?</p>
+                <p>Python memiliki banyak fungsi bawaan (<code>print</code>, <code>abs</code>, dll), namun kita juga
+                  dapat
+                  <span class="font-semibold">membuat fungsi sendiri</span> untuk mempermudah pemrograman.
+                </p>
+
+                <p class="font-semibold text-slate-900">🆘 1. Fungsi <code>help()</code></p>
+                <p>Digunakan untuk mengetahui cara kerja suatu fungsi.
+                  <br>Contoh: <code>help(round)</code> ➜ menampilkan penjelasan fungsi <code>round()</code>.
+                </p>
+                <p class="italic text-slate-600">Catatan: Jangan gunakan <code>help(round(-2.01))</code> karena Python
+                  akan
+                  menjalankan fungsi dulu baru memberi help pada hasilnya.</p>
+
+                <p class="font-semibold text-slate-900">🛠 2. Membuat Fungsi Sendiri</p>
+                <p>Menggunakan struktur:
+                  <br><code>def nama_fungsi(parameter):</code>
+                </p>
+                <p><code>return</code> mengembalikan nilai dari fungsi. Tanpa <code>return</code> hasilnya akan menjadi
+                  <code>None</code>.
+                </p>
+
+                <p class="font-semibold text-slate-900">💬 3. Docstring</p>
+                <p>Penjelasan fungsi ditulis tepat setelah header fungsi:
+                  <br><code>""" Isi penjelasan fungsi di sini """</code>
+                  <br>Tampil ketika dipanggil dengan <code>help(nama_fungsi)</code>.
+                </p>
+
+                <p class="font-semibold text-slate-900">⚙️ 4. Default Parameter</p>
+                <p>Fungsi dapat memiliki nilai default untuk parameter:
+                  <br><code>def greet(who = "Colin")</code>
+                  <br>Jika argumen tidak diberikan ➜ memakai nilai default.
+                </p>
+
+                <p class="font-semibold text-slate-900">🧠 5. Fungsi sebagai Argumen (Higher Order Functions)</p>
+                <p>Python memungkinkan fungsi dipakai sebagai parameter fungsi lain.
+                  <br>Contoh: <code>max(..., key=mod_5)</code> memilih nilai terbesar berdasarkan sisa bagi 5, bukan
+                  nilai
+                  aslinya.
+                </p>
+
+                <p class="pt-1 italic text-slate-600">
+                  Kesimpulan: Fungsi membantu menyederhanakan kode. Gunakan <code>help()</code> untuk memahami fungsi,
+                  tulis
+                  <code>docstring</code> untuk dokumentasi, dan manfaatkan <code>default parameter</code> serta
+                  <code>higher-order function</code> untuk kode yang lebih efisien.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-boolean" aria-expanded="false"
+                aria-controls="timeline-item-boolean">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="text-lg font-semibold text-slate-900 my-2">Booleans & Percabangan</h3>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-boolean"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+
+                <ul class="space-y-3">
+                  <li><strong>Boolean</strong> → tipe data dengan dua nilai: <code>True</code> atau <code>False</code>.
+                  </li>
+
+                  <li><strong>Operasi perbandingan</strong>:
+                    <code>==</code> sama; <code>!=</code> tidak sama; <code>></code> lebih besar; <code><</code> lebih
+                    kecil;
+                    digunakan untuk menghasilkan nilai True/False.
+                  </li>
+
+                  <li><strong>Operator logika</strong>:
+                    <code>and</code> (dan), <code>or</code> (atau), <code>not</code> (tidak) → menggabungkan nilai
+                    boolean.
+                  </li>
+
+                  <li><strong>Conditional (percabangan)</strong>:
+                    <code>if</code>, <code>elif</code>, <code>else</code> digunakan untuk menjalankan kode tertentu jika
+                    kondisi True.
+                  </li>
+
+                  <li><strong>Konversi ke boolean</strong>:
+                    <code>bool()</code> → angka 0 = False, angka selain 0 = True; string kosong "" = False, lainnya =
+                    True.
+                  </li>
+
+                  <li><strong>Tips</strong>: gunakan tanda kurung <code>( )</code> agar kondisi logika lebih jelas &
+                    menghindari bug.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-loops" aria-expanded="false" aria-controls="timeline-item-loops">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="text-lg font-semibold text-slate-900 my-2">Loops (Perulangan)</h3>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-loops"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+
+                <ul class="space-y-3">
+
+                  <li><strong>Loop</strong> → digunakan untuk menjalankan kode berulang kali secara otomatis.</li>
+
+                  <li><strong>For loop</strong>: mengulang item dalam urutan seperti list, tuple, atau string.
+                    Contoh: <code>for planet in planets:</code> → menjalankan kode untuk setiap elemen.
+                  </li>
+
+                  <li><strong>range()</strong>: menghasilkan urutan angka untuk loop tanpa list,
+                    contoh: <code>for i in range(5):</code>.
+                  </li>
+
+                  <li><strong>While loop</strong>: menjalankan kode selama kondisi bernilai <code>True</code>.
+                    Contoh: <code>while i < 10:</code>.
+                  </li>
+
+                  <li><strong>List comprehension</strong>: cara singkat membuat list baru menggunakan loop →
+                    contoh: <code>[n**2 for n in range(10)]</code>.
+                  </li>
+
+                  <li><strong>Filter dalam list comprehension</strong>: menambahkan kondisi setelah loop →
+                    contoh: <code>[planet for planet in planets if len(planet) < 6]</code>.
+                  </li>
+
+                  <li><strong>Transformasi + kondisi</strong>: memodifikasi elemen sekaligus mem-filter →
+                    contoh: <code>[planet.upper() + "!" for planet in planets if len(planet) < 6]</code>.
+                  </li>
+
+                  <li><strong>Tips</strong>: list comprehension itu ringkas & cepat, tapi gunakan hanya jika masih mudah
+                    dibaca.
+                  </li>
+
+                </ul>
+              </div>
+            </div>
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-strings" aria-expanded="false"
+                aria-controls="timeline-item-strings">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="text-lg font-semibold text-slate-900 my-2">Strings</h3>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-strings"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+                <ul class="space-y-3">
+                  <li><strong>Strings</strong> → tipe data untuk teks, dapat menggunakan kutip tunggal <code>' '</code>
+                    atau ganda <code>" "</code>.</li>
+                  <li><strong>Escaping karakter</strong> menggunakan backslash:
+                    <code>\'</code> untuk tanda kutip, <code>\\</code> untuk backslash, <code>\n</code> untuk newline.
+                  </li>
+                  <li><strong>Triple quotes</strong> (<code>""" """</code>) memungkinkan string multi-baris.</li>
+                  <li><strong>String sebagai sequence</strong> → bisa di-index, di-slice, di-loop, tetapi
+                    <strong>immutable</strong>.
+                  </li>
+                  <li><strong>Metode string umum</strong>:
+                    <code>.upper()</code>, <code>.lower()</code>, <code>.index()</code>, <code>.startswith()</code>,
+                    <code>.endswith()</code>.
+                  </li>
+                  <li><strong>split() & join()</strong> → <code>.split()</code> memecah string menjadi list,
+                    <code>.join()</code> menyatukan list menjadi string.
+                  </li>
+                  <li><strong>format()</strong> → menyisipkan variabel ke string dengan placeholder <code>{}</code>,
+                    lebih
+                    rapi dibandingkan <code>+</code>.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="relative mt-6">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-dict" aria-expanded="false" aria-controls="timeline-item-dict">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="text-lg font-semibold text-slate-900 my-2">Dictionaries</h3>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-dict"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+                <ul class="space-y-3">
+                  <li><strong>Dictionary</strong> → struktur data pasangan <em>key → value</em>,
+                    contoh: <code>{'one': 1, 'two': 2}</code>.</li>
+                  <li><strong>Menambah / mengubah data</strong>:
+                    <code>dict['key'] = value</code>.
+                  </li>
+                  <li><strong>Dictionary comprehension</strong>:
+                    <code>{planet: planet[0] for planet in planets}</code> → membentuk dictionary otomatis dalam loop.
+                  </li>
+                  <li><strong>Pengecekan key</strong>:
+                    <code>'Earth' in dict</code> mengembalikan True/False.
+                  </li>
+                  <li><strong>Looping dictionary</strong>:
+                    <code>for key in dict</code> atau <code>for key, value in dict.items()</code> untuk akses keduanya.
+                  </li>
+                  <li><strong>Mengakses koleksi key/value</strong>:
+                    <code>dict.keys()</code>, <code>dict.values()</code>, dan <code>dict.items()</code>.
+                  </li>
+                  <li><strong>Kegunaan umum</strong> → menyimpan data terstruktur, lookup cepat, dan sering dipakai
+                    dalam
+                    data science.</li>
+                </ul>
+              </div>
+            </div>
+
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-imports" aria-expanded="false"
+                aria-controls="timeline-item-imports">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="text-lg font-semibold text-slate-900 my-2">Imports & Operator Overloading</h3>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-imports"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+
+                <ul class="space-y-3">
+
+                  <li><strong>Imports</strong> digunakan untuk memakai module/library tambahan di Python, baik dari
+                    standard library maupun library eksternal.</li>
+
+                  <li><strong>Module</strong> adalah kumpulan variabel, fungsi, dan nilai. Contoh:<br>
+                    <code>import math</code> → <code>math.pi</code>, <code>math.log()</code>.
+                  </li>
+
+                  <li><strong>dir(module)</strong> menampilkan daftar variabel & fungsi yang ada di module tersebut.<br>
+                    <code>dir(math)</code> → menampilkan semua atribut dalam module math.
+                  </li>
+
+                  <li><strong>Menggunakan alias</strong>:
+                    <code>import math as mt</code> → memakai <code>mt.pi</code>.
+                  </li>
+
+                  <li><strong>Star import</strong> → <code>from math import *</code><br>
+                    memanggil variabel langsung tanpa prefix (<code>pi</code> bukan <code>math.pi</code>) tapi
+                    berpotensi
+                    konflik jika ada nama sama antar module.
+                  </li>
+
+                  <li><strong>Import spesifik</strong> (yang paling aman):<br>
+                    <code>from math import log, pi</code>
+                  </li>
+
+                  <li><strong>Submodule</strong> → module di dalam module.<br>
+                    Contoh: <code>numpy.random</code>, sehingga pemanggilan menjadi <code>numpy.random.randint()</code>.
+                  </li>
+
+                  <li><strong>Tipe objek baru dari library</strong> (misal NumPy, Pandas, Matplotlib) memiliki tipe data
+                    sendiri, bukan hanya int/float/list/string.<br>
+                    Contoh: NumPy mengembalikan <code>numpy.ndarray</code>.</li>
+
+                  <li><strong>Tiga tools untuk memahami objek asing</strong>:<br>
+                    ➤ <code>type(obj)</code> → tipe datanya apa<br>
+                    ➤ <code>dir(obj)</code> → daftar atribut/metode<br>
+                    ➤ <code>help(obj)</code> → penjelasan lengkap
+                  </li>
+
+                  <li><strong>Operator Overloading</strong> → library bisa menentukan cara operator bekerja untuk tipe
+                    data mereka.<br>
+                    ➤ List: <code>[1,2] + 10</code> → error<br>
+                    ➤ NumPy: <code>array + 10</code> → ditambahkan ke semua elemen
+                  </li>
+
+                  <li><strong>Overloading pada TensorFlow</strong>:
+                    <code>a + b</code> bukan menghasilkan angka 2, tapi <strong>Tensor</strong> (simbol operasi
+                    perhitungan).
+                  </li>
+
+                  <li><strong>Pandas juga menggunakan operator overloading</strong> sehingga ekspresi filtering
+                    seperti:<br>
+                    <code>df[(df['population'] > 10**6) & (df['continent'] == 'South America')]</code><br>
+                    bisa berjalan karena banyak operator di-override.
+                  </li>
+
+                  <li><strong>Metode dengan double underscore</strong> (dunder) seperti <code>__add__</code>,
+                    <code>__contains__</code>, <code>__getitem__</code> digunakan untuk mendefinisikan perilaku
+                    operator.<br>
+                    ➤ <code>x in list</code> memanggil <code>list.__contains__()</code><br>
+                    ➤ <code>a + b</code> memanggil <code>__add__()</code>
+                  </li>
+
+                  <li><strong>Kesimpulan</strong>:
+                    Impor membuka akses ke library Python; library sering memiliki tipe data khusus dan mengubah cara
+                    operator bekerja, sehingga penting memakai <code>type()</code>, <code>dir()</code>, dan
+                    <code>help()</code> untuk memahaminya.
+                  </li>
+
+                </ul>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sql" class="mb-26" data-aos="fade-up" data-aos-delay="400">
+      <div class="max-w-6xl mx-auto px-6">
+
+        <div class="relative pl-8 bg-white/70 border border-black/10 rounded-2xl shadow-lg p-8 md:p-12">
+          <div id="timeline-accordion" data-accordion="collapse" class="space-y-8">
+            <div class="flex justify-center mb-4">
+              <img src="SQL.png" class="w-74">
+            </div>
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-sql" aria-expanded="false" aria-controls="timeline-item-sql">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="text-lg font-semibold text-slate-900 my-2">SQL — Introduction & BigQuery Dasar</h3>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-sql"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+
+                <ul class="space-y-3">
+
+                  <li><strong>SQL (Structured Query Language)</strong> adalah bahasa yang digunakan untuk mengelola dan
+                    mengambil data dari database — kemampuan fundamental untuk data scientist.</li>
+
+                  <li><strong>Kita memakai BigQuery</strong>, layanan Google untuk menjalankan SQL pada dataset
+                    berukuran
+                    sangat besar.</li>
+
+                  <li><strong>Membuat Client BigQuery</strong> (langkah wajib untuk berinteraksi dengan dataset):
+                    <code>from google.cloud import bigquery</code><br>
+                    <code>client = bigquery.Client()</code>
+                  </li>
+
+                  <li><strong>Mengakses dataset publik Kaggle</strong> (contoh: dataset Hacker News yang ada di project
+                    <code>bigquery-public-data</code>):<br>
+                    <code>dataset_ref = client.dataset("hacker_news", project="bigquery-public-data")</code><br>
+                    <code>dataset = client.get_dataset(dataset_ref)</code>
+                  </li>
+
+                  <li><strong>Dataset = kumpulan tabel</strong>. Untuk menampilkan daftar tabel:<br>
+                    <code>tables = list(client.list_tables(dataset))</code><br>
+                    Output:<br>
+                    comments • full • full_201510 • stories
+                  </li>
+
+                  <li><strong>Mengambil tabel</strong> (contoh tabel <code>full</code>):<br>
+                    <code>table_ref = dataset_ref.table("full")</code><br>
+                    <code>table = client.get_table(table_ref)</code>
+                  </li>
+
+                  <li><strong>Schema</strong> = struktur tabel → daftar kolom, tipe data, mode, dan deskripsi.<br>
+                    Tampilkan schema:<br>
+                    <code>table.schema</code>
+                  </li>
+
+                  <li><strong>Makna SchemaField</strong> (contoh):
+                    <code>SchemaField('by', 'STRING', 'NULLABLE', "The username of the item's author.")</code><br>
+                    ➤ nama kolom: <code>by</code><br>
+                    ➤ tipe data: string<br>
+                    ➤ memperbolehkan NULL<br>
+                    ➤ berisi username penulis item
+                  </li>
+
+                  <li><strong>Preview isi tabel</strong> (melihat 5 baris pertama):<br>
+                    <code>client.list_rows(table, max_results=5).to_dataframe()</code>
+                  </li>
+
+                  <li><strong>Preview kolom tertentu</strong> (contoh kolom <code>by</code>):<br>
+                    <code>client.list_rows(table, selected_fields=table.schema[:1], max_results=5).to_dataframe()</code>
+                  </li>
+
+                  <li><strong>Disclaimer penggunaan BigQuery</strong>:
+                    setiap pengguna Kaggle mendapat quota scan 5 TB / 30 hari. SELECT query bisa menghabiskan kuota ini
+                    jika dataset besar.
+                    → Pelajaran ini masih tahap membaca metadata, sehingga aman dan tidak memakai banyak kuota.
+                  </li>
+
+                  <li><strong>Kesimpulan:</strong> hingga tahap ini kita sudah bisa:
+                    ➤ membuat <code>Client</code><br>
+                    ➤ mengakses dataset publik<br>
+                    ➤ melihat daftar tabel<br>
+                    ➤ mengambil tabel<br>
+                    ➤ membaca schema<br>
+                    ➤ menampilkan baris pertama untuk mengecek data
+                  </li>
+
+                </ul>
+              </div>
+            </div>
+
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-sql-select" aria-expanded="false"
+                aria-controls="timeline-item-sql-select">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="text-lg font-semibold text-slate-900 my-2">SQL — SELECT, FROM, WHERE & Menjalankan Query di
+                    BigQuery</h3>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-sql-select"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+
+                <ul class="space-y-3">
+
+                  <li><strong>SQL Query</strong> memungkinkan kita mengambil data spesifik dari dataset besar. Query
+                    dasar
+                    menggunakan tiga keyword utama: <code>SELECT</code>, <code>FROM</code>, dan <code>WHERE</code>.</li>
+
+                  <li><strong>SELECT ... FROM</strong> → memilih kolom dari tabel pada dataset.
+                    <br>Contoh mengambil kolom <code>Name</code> dari tabel <code>pets</code>:
+                    <br><code>SELECT Name FROM `bigquery-public-data.pet_records.pets`</code>
+                    <br>Perhatikan: tabel ditulis dengan <strong>backticks (`)</strong>, bukan tanda kutip
+                    <code>'</code>
+                    atau <code>"</code>.
+                  </li>
+
+                  <li><strong>WHERE</strong> → digunakan untuk memilih baris berdasarkan kondisi tertentu.
+                    <br>Contoh mengambil nama hewan yang berjenis kucing:
+                    <br><code>SELECT Name FROM `...pets` WHERE Animal = 'Cat'</code>
+                  </li>
+
+                  <li><strong>Contoh Query Dunia Nyata — OpenAQ (Air Quality dataset)</strong>:
+                    <br>Mengambil semua nama kota di mana <code>country = 'US'</code>:
+                    <br><code>
+        SELECT city<br>
+        FROM `bigquery-public-data.openaq.global_air_quality`<br>
+        WHERE country = 'US'
+        </code>
+                  </li>
+
+                  <li><strong>Menjalankan Query di Python (BigQuery)</strong>:
+                    <ul class="list-disc pl-5 space-y-1">
+                      <li>Buat Client → <code>client = bigquery.Client()</code></li>
+                      <li>Set query → <code>query_job = client.query(query)</code></li>
+                      <li>Convert ke DataFrame → <code>df = query_job.to_dataframe()</code></li>
+                    </ul>
+                  </li>
+
+                  <li><strong>Menghitung data hasil query</strong>:
+                    <br>Contoh menghitung kota US dengan measurement terbanyak:
+                    <br><code>us_cities.city.value_counts().head()</code>
+                  </li>
+
+                  <li><strong>Select banyak kolom</strong> → gunakan koma:
+                    <br><code>SELECT city, country FROM `...global_air_quality` WHERE country = 'US'</code>
+                  </li>
+
+                  <li><strong>Select semua kolom</strong>:
+                    <br><code>SELECT * FROM `...global_air_quality` WHERE country = 'US'</code>
+                  </li>
+
+                  <li><strong>Format triple quotes (""" ) di Python</strong> → digunakan agar query panjang tetap berupa
+                    satu string.</li>
+
+                  <li><strong>SQL tidak wajib huruf kapital</strong> (select / SELECT sama saja) tetapi kapital lebih
+                    mudah dibaca.</li>
+
+                  <li><strong>Batas pemakaian BigQuery</strong>:
+                    <ul class="list-disc pl-5 space-y-1">
+                      <li>Setiap user Kaggle mendapat <strong>5 TB scan / 30 hari</strong></li>
+                      <li>Dataset besar dapat menghabiskan kuota dalam beberapa query</li>
+                    </ul>
+                  </li>
+
+                  <li><strong>Dry-Run untuk mengecek biaya query sebelum dijalankan</strong>:
+                    <br><code>config = bigquery.QueryJobConfig(dry_run=True)</code>
+                    <br><code>dry_job = client.query(query, job_config=config)</code>
+                    <br><code>dry_job.total_bytes_processed</code>
+                  </li>
+
+                  <li><strong>Membatasi biaya query</strong>:
+                    <br><code>config = bigquery.QueryJobConfig(maximum_bytes_billed=1000000)</code>
+                    <br>Jika query melebihi limit → query otomatis dibatalkan.
+                  </li>
+
+                  <li><strong>Ringkasan kemampuan setelah materi ini</strong>:
+                    <br>➤ Membuat query SELECT/FROM/WHERE<br>
+                    ➤ Mengambil 1 kolom, banyak kolom, atau semua kolom<br>
+                    ➤ Menjalankan query dengan BigQuery<br>
+                    ➤ Mengubah hasil ke DataFrame<br>
+                    ➤ Menghitung dan menganalisis hasil query<br>
+                    ➤ Mengecek dan membatasi biaya BigQuery tanpa merusak kuota
+                  </li>
+
+                </ul>
+              </div>
+            </div>
+
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-aggregation" aria-expanded="false"
+                aria-controls="timeline-item-aggregation">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="text-lg font-semibold text-slate-900 my-2">SQL — COUNT(), GROUP BY, HAVING & Analisis
+                    Komentar Hacker News</h3>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-aggregation"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+
+                <ul class="space-y-3">
+
+                  <li><strong>COUNT()</strong> adalah fungsi agregasi yang menghitung jumlah baris/entri dalam kolom.
+                    <br>Contoh: <code>SELECT COUNT(ID) FROM pets</code> → hasil = 4 jika ada 4 ID.
+                  </li>
+
+                  <li><strong>Fungsi agregasi</strong> menggabungkan banyak nilai dan mengembalikan 1 nilai.
+                    <br>Contoh fungsi agregasi lain: <code>SUM()</code>, <code>AVG()</code>, <code>MIN()</code>,
+                    <code>MAX()</code>.
+                  </li>
+
+                  <li><strong>GROUP BY</strong> mengelompokkan baris berdasarkan nilai kolom tertentu untuk dihitung
+                    menggunakan fungsi agregasi.
+                    <br>Contoh mengetahui jumlah hewan tiap jenis:
+                    <br><code>SELECT Animal, COUNT(ID) FROM pets GROUP BY Animal</code>
+                    <br>→ 1 rabbit, 1 dog, 2 cats (karena dikelompokkan berdasarkan Animal).
+                  </li>
+
+                  <li><strong>HAVING</strong> digunakan untuk memfilter hasil <code>GROUP BY</code>.
+                    <br>Contoh kelompok dengan jumlah ID lebih dari 1:
+                    <br><code>SELECT Animal, COUNT(ID) FROM pets GROUP BY Animal HAVING COUNT(ID) > 1</code>
+                  </li>
+
+                  <li><strong>Contoh nyata — Hacker News dataset</strong>
+                    <br>Menentukan komentar yang paling banyak dibalas dengan mengelompokkan berdasarkan kolom
+                    <code>parent</code> dan menghitung <code>id</code> setiap komentar balasan.
+                    <br><code>
+SELECT parent, COUNT(id)<br>
+FROM `bigquery-public-data.hacker_news.full`<br>
+GROUP BY parent<br>
+HAVING COUNT(id) > 10
+        </code>
+                  </li>
+
+                  <li><strong>Versi lebih baik dengan alias & COUNT(1)</strong> — lebih cepat dan lebih jelas.
+                    <br><code>
+SELECT parent, COUNT(1) AS NumPosts<br>
+FROM `bigquery-public-data.hacker_news.full`<br>
+GROUP BY parent<br>
+HAVING COUNT(1) > 10
+        </code>
+                    <br>📌 <span class="italic">Tujuan aliasing:</span> mengganti nama kolom hasil agregasi agar lebih
+                    deskriptif.
+                  </li>
+
+                  <li><strong>Catatan penting GROUP BY</strong>:
+                    <ul class="list-disc pl-5 space-y-1">
+                      <li>GROUP BY harus disertai fungsi agregasi</li>
+                      <li>Jika memakai GROUP BY, setiap kolom harus:
+                        <br>• ada dalam GROUP BY, atau
+                        <br>• ada di fungsi agregasi
+                      </li>
+                    </ul>
+                  </li>
+
+                  <li><strong>Contoh query yang benar</strong>:
+                    <br><code>
+SELECT parent, COUNT(id)<br>
+FROM `bigquery-public-data.hacker_news.full`<br>
+GROUP BY parent
+        </code>
+                  </li>
+
+                  <li><strong>Contoh query yang salah</strong> (kolom author tidak masuk GROUP BY atau agregasi →
+                    ERROR):
+                    <br><code>
+SELECT `by` AS author, parent, COUNT(id)<br>
+FROM `bigquery-public-data.hacker_news.full`<br>
+GROUP BY parent
+        </code>
+                    <br>📌 Error: kolom <code>by</code> tidak dikelompokkan maupun diagregasi.
+                  </li>
+
+                  <li><strong>Catatan BigQuery</strong>: gunakan backticks <code>` `</code> untuk nama tabel & kolom,
+                    terutama ketika nama tersebut merupakan <span class="italic">reserved keyword</span>.
+                  </li>
+
+                  <li><strong>Ringkasan skill baru</strong>:
+                    <br>✔ Menghitung data tiap kelompok (COUNT)<br>
+                    ✔ Mengelompokkan data berdasarkan kolom (GROUP BY)<br>
+                    ✔ Memfilter kelompok berdasarkan syarat (HAVING)<br>
+                    ✔ Aliasing untuk nama kolom yang jelas<br>
+                    ✔ Menganalisis komentar paling populer di Hacker News
+                  </li>
+
+                </ul>
+              </div>
+            </div>
+
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-order" aria-expanded="false" aria-controls="timeline-item-order">
+                <div class="flex items-center justify-between gap-4">
+                  <h2 class="text-lg font-semibold text-slate-900 my-2">SQL — ORDER BY</h2>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-order"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+
+                <p class="mb-3">
+                  <span class="font-semibold">ORDER BY</span> digunakan untuk mengurutkan hasil query. Biasanya berada
+                  di
+                  akhir query.
+                  ORDER BY dapat mengurutkan angka, teks, maupun tanggal. Untuk urutan sebaliknya gunakan <span
+                    class="font-semibold">DESC</span>.
+                </p>
+
+                <p class="mb-3">
+                  SQL juga mengenali tipe <span class="font-semibold">DATE</span> dan <span
+                    class="font-semibold">DATETIME</span>. Untuk mengambil
+                  bagian tertentu dari tanggal (tahun, hari, minggu, dll) gunakan fungsi <span
+                    class="font-semibold">EXTRACT()</span>.
+                </p>
+
+                <div class="border border-slate-200 rounded-md p-3 bg-white text-xs mb-3">
+                  <p class="font-semibold mb-1">Contoh query studi kasus:</p>
+                  <pre>
+SELECT COUNT(consecutive_number) AS num_accidents,
+       EXTRACT(DAYOFWEEK FROM timestamp_of_crash) AS day_of_week
+FROM `bigquery-public-data.nhtsa_traffic_fatalities.accident_2015`
+GROUP BY day_of_week
+ORDER BY num_accidents DESC;
+      </pre>
+                </div>
+
+                <p>
+                  Hasilnya menunjukkan jumlah kecelakaan fatal per hari dalam seminggu. Nilai DAYOFWEEK = 1 berarti
+                  Minggu, 7 berarti Sabtu.
+                  Dari data 2015, kecelakaan paling banyak terjadi hari Minggu dan Sabtu, dan paling sedikit terjadi
+                  hari
+                  Selasa.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-cte" aria-expanded="false" aria-controls="timeline-item-cte">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="text-lg font-semibold text-slate-900 my-2">SQL — AS & WITH</h3>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-cte"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+
+                <p class="mb-3">
+                  <span class="font-semibold">AS</span> digunakan untuk mengganti nama kolom hasil query (alias),
+                  sehingga
+                  tabel yang ditampilkan
+                  lebih mudah dibaca. Misalnya, hasil <span class="font-semibold">COUNT()</span> dapat dinamai ulang
+                  menjadi <em>Number</em>.
+                </p>
+
+                <p class="mb-4">
+                  <span class="font-semibold">WITH ... AS</span> digunakan untuk membuat Common Table Expression (CTE),
+                  yaitu tabel sementara
+                  yang hidup hanya selama query tersebut dijalankan. CTE membantu memecah query panjang menjadi bagian
+                  yang lebih mudah dipahami.
+                </p>
+
+                <div class="border border-slate-200 rounded-md p-3 bg-white text-xs mb-4">
+                  <p class="font-semibold mb-1">Contoh query studi kasus (Bitcoin transaction per day):</p>
+                  <pre>
+WITH time AS 
+(
+    SELECT DATE(block_timestamp) AS trans_date
+    FROM `bigquery-public-data.crypto_bitcoin.transactions`
+)
+SELECT COUNT(1) AS transactions,
+       trans_date
+FROM time
+GROUP BY trans_date
+ORDER BY trans_date;
+      </pre>
+                </div>
+
+                <p class="mb-2">
+                  Query di atas mengubah <code>block_timestamp</code> (tipe DATETIME) menjadi tanggal murni menggunakan
+                  <code>DATE()</code>,
+                  lalu menghitung jumlah transaksi Bitcoin per hari. Data dikembalikan dalam urutan tanggal sehingga
+                  mudah
+                  digunakan untuk visualisasi.
+                </p>
+
+                <p>
+                  CTE membuat proses <em>data cleaning</em> dipindahkan ke SQL — sangat berguna terutama di BigQuery
+                  karena jauh lebih cepat
+                  dibandingkan memproses data mentah di Pandas.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="relative">
+              <div class="absolute -left-5 top-2 w-3 h-3 bg-white border-2 border-slate-300 rounded-full"></div>
+
+
+              <button type="button"
+                class="w-full text-left px-0 py-3 border border-transparent rounded-md hover:bg-gray-50"
+                data-accordion-target="#timeline-item-join" aria-expanded="false" aria-controls="timeline-item-join">
+                <div class="flex items-center justify-between gap-4">
+                  <h2 class="text-lg font-semibold text-slate-900 my-2">SQL — Menggabungkan data dari banyak tabel
+                    menggunakan JOIN
+                  </h2>
+                  <svg data-accordion-icon class="w-4 h-4 shrink-0 text-slate-400" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+
+              <div id="timeline-item-join"
+                class="hidden mt-3 text-sm text-slate-700 bg-white/70 backdrop-blur-sm border border-gray-200 rounded-lg p-4 shadow-sm">
+
+                <p class="mb-3">
+                  JOIN digunakan ketika data yang ingin kita ambil tersebar di beberapa tabel. Tanpa JOIN, kita perlu
+                  mengecek hubungan antar data secara manual.
+                  Dengan JOIN, SQL akan mencocokkan baris antar tabel berdasarkan kolom tertentu untuk menghasilkan
+                  tabel
+                  gabungan.
+                </p>
+
+                <p class="mb-3 font-semibold text-slate-800">📌 Contoh sederhana</p>
+                <p class="mb-3">
+                  Misalkan tersedia dua tabel:
+                </p>
+
+                <ul class="list-disc ml-6 mb-4">
+                  <li><strong>pets</strong> — berisi informasi hewan (ID, Name, Animal)</li>
+                  <li><strong>owners</strong> — berisi informasi pemilik (ID, Name, Pet_ID)</li>
+                </ul>
+
+                <p class="mb-3">
+                  Baris pada tabel <strong>owners</strong> memiliki <strong>Pet_ID</strong> yang merujuk ke
+                  <strong>ID</strong> pada tabel <strong>pets</strong>.
+                  JOIN menggabungkan keduanya sehingga kita dapat mengetahui siapa pemilik setiap hewan.
+                </p>
+
+                <div class="border border-slate-200 rounded-md p-3 bg-white text-xs mb-4">
+                  <p class="font-semibold mb-1">Query sederhana:</p>
+                  <pre>
+SELECT p.Name AS pet_name,
+       o.Name AS owner_name
+FROM pets AS p
+INNER JOIN owners AS o
+    ON p.ID = o.Pet_ID;
+      </pre>
+                </div>
+
+                <p class="mb-5">
+                  Karena kedua tabel memiliki kolom <strong>ID</strong>, kita memberi alias <strong>p</strong> dan
+                  <strong>o</strong>
+                  agar SQL tahu dari tabel mana kolom tersebut diambil. INNER JOIN hanya mengembalikan baris yang cocok
+                  di
+                  kedua tabel.
+                </p>
+
+                <hr class="my-5 border-dashed border-slate-300">
+
+                <p class="mb-3 font-semibold text-slate-800">📌 Contoh studi kasus — GitHub license dataset</p>
+
+                <p class="mb-3">
+                  Dataset GitHub memiliki dua tabel:
+                </p>
+
+                <ul class="list-disc ml-6 mb-4">
+                  <li><strong>licenses</strong> — jenis lisensi setiap repository</li>
+                  <li><strong>sample_files</strong> — daftar file di setiap repository</li>
+                </ul>
+
+                <p class="mb-3">
+                  Target: menghitung berapa banyak file yang dirilis dengan setiap jenis lisensi.
+                </p>
+
+                <div class="border border-slate-200 rounded-md p-3 bg-white text-xs mb-4">
+                  <p class="font-semibold mb-1">Query BigQuery:</p>
+                  <pre>
+SELECT L.license,
+       COUNT(1) AS number_of_files
+FROM `bigquery-public-data.github_repos.sample_files` AS sf
+INNER JOIN `bigquery-public-data.github_repos.licenses` AS L
+    ON sf.repo_name = L.repo_name
+GROUP BY L.license
+ORDER BY number_of_files DESC;
+      </pre>
+                </div>
+
+                <p class="mb-3">
+                  Penjelasan:
+                </p>
+
+                <ul class="list-disc ml-6 mb-3">
+                  <li><strong>JOIN</strong> menggabungkan tabel berdasarkan repo_name</li>
+                  <li><strong>GROUP BY</strong> mengelompokkan data berdasarkan license</li>
+                  <li><strong>COUNT(1)</strong> menghitung jumlah file pada setiap license</li>
+                  <li><strong>ORDER BY DESC</strong> mengurutkan dari jumlah file terbanyak</li>
+                </ul>
+
+                <p class="mb-0">
+                  JOIN adalah skill yang akan sangat sering digunakan dan semakin efisien seiring latihan. Pada praktik
+                  nyata,
+                  JOIN memungkinkan eksplorasi relasi antar tabel secara cepat sebelum analisis lebih lanjut.
+                </p>
+              </div>
+            </div>
+
+
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section id="certificates" class="mb-26" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center pl-8 bg-white/70 border border-black/10 rounded-2xl shadow-lg p-8 md:p-12">
+        <h1 class="text-6xl lg font-bold mb-14">Sertifikat Python & Sql</h1>
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+          <img src="Sertifikat Python.png" alt="Certificate Python"
+            class="w-full md:w-1/2 aspect-[4/3] object-cover rounded-xl border-2 border-dark-350 shadow-sm"
+            data-aos="fade-left" data-aos-delay="300">
+
+          <img src="sertifikat Sql.png" alt="Certificate SQL"
+            class="w-full md:w-1/2 aspect-[4/3] object-cover rounded-xl border-2 border-dark-350 shadow-sm"
+            data-aos="fade-right" data-aos-delay="300">
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+<div class="fixed top-6 right-6 z-50">
+    
+    <button id="fabBtn"
+      class="w-14 h-14 rounded-full
+             bg-white shadow-lg
+             flex items-center justify-center
+             hover:shadow-xl hover:scale-105
+             transition-all duration-200">
+      <svg id="fabIcon"
+        class="w-6 h-6 text-slate-700 transition-transform duration-300"
+        fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+
+    <div id="fabMenu"
+      class="absolute top-16 right-0 w-48
+             bg-white rounded-2xl shadow-xl
+             overflow-hidden
+             opacity-0 scale-95 pointer-events-none
+             transition-all duration-300 ease-out
+             origin-top-right">
+      
+      <a href="#hero" class="fab-item flex items-center gap-3 px-4 py-3 hover:bg-gray-50 border-b border-gray-100">
+        <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-5H9v5H4a1 1 0 0 1-1-1Z"/>
+          </svg>
+        </div>
+        <span class="text-gray-700 font-medium">Home</span>
+      </a>
+
+      <a href="#python" class="fab-item flex items-center gap-3 px-4 py-3 hover:bg-gray-50 border-b border-gray-100">
+        <div class="w-10 h-10 rounded-full bg-green-50 flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-green-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2c-1.7 0-3 .4-3 2.5v3h6v1H6.5C4.6 8.5 4 10 4 11.5v3C4 16.6 5.4 18 7.5 18H11v-3h6v-1h.5c1.9 0 2.5-1.5 2.5-3v-3c0-1.6-1.4-3-3.5-3H13V4.5C13 2.4 11.7 2 12 2Z"/>
+          </svg>
+        </div>
+        <span class="text-gray-700 font-medium">Python</span>
+      </a>
+
+      <a href="#sql" class="fab-item flex items-center gap-3 px-4 py-3 hover:bg-gray-50 border-b border-gray-100">
+        <div class="w-10 h-10 rounded-full bg-purple-50 flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-purple-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <ellipse cx="12" cy="5" rx="8" ry="3"/>
+            <path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+            <path d="M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/>
+          </svg>
+        </div>
+        <span class="text-gray-700 font-medium">SQL</span>
+      </a>
+
+      <a href="#certificates" class="fab-item flex items-center gap-3 px-4 py-3 hover:bg-gray-50">
+        <div class="w-10 h-10 rounded-full bg-amber-50 flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-amber-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2 9 7l-6 1 4 4-.8 6L12 16l5.8 2-1-6 4-4-6-1Z"/>
+          </svg>
+        </div>
+        <span class="text-gray-700 font-medium">Sertifikat</span>
+      </a>
+
+    </div>
+  </div> 
+
+
+  <script src="https://unpkg.com/flowbite@1.7.0/dist/flowbite.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 900,
+      once: true
+    });
+  </script>
+
+  <script>
+    document.querySelectorAll("[data-accordion-target]").forEach(button => {
+      button.addEventListener("click", () => {
+        const targetId = button.getAttribute("data-accordion-target");
+        const content = document.querySelector(targetId);
+
+        const expanded = button.getAttribute("aria-expanded") === "true";
+
+        button.setAttribute("aria-expanded", !expanded);
+
+        if (!expanded) {
+          content.classList.remove("hidden");
+        } else {
+          content.classList.add("hidden");
+        }
+      });
+    });
+    const fabBtn = document.getElementById('fabBtn');
+    const fabMenu = document.getElementById('fabMenu');
+    const fabIcon = document.getElementById('fabIcon');
+
+    let isOpen = false;
+
+    fabBtn.addEventListener('click', () => {
+      isOpen = !isOpen;
+
+      if (isOpen) {
+        fabMenu.classList.remove('opacity-0', 'scale-95', 'pointer-events-none');
+        fabMenu.classList.add('opacity-100', 'scale-100');
+        fabIcon.style.transform = 'rotate(90deg)';
+      } else {
+        fabMenu.classList.add('opacity-0', 'scale-95', 'pointer-events-none');
+        fabMenu.classList.remove('opacity-100', 'scale-100');
+        fabIcon.style.transform = 'rotate(0deg)';
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('#fabBtn') && !e.target.closest('#fabMenu')) {
+        if (isOpen) {
+          isOpen = false;
+          fabMenu.classList.add('opacity-0', 'scale-95', 'pointer-events-none');
+          fabMenu.classList.remove('opacity-100', 'scale-100');
+          fabIcon.style.transform = 'rotate(0deg)';
+        }
+      }
+    });
+
+    document.querySelectorAll('.fab-item').forEach(item => {
+      item.addEventListener('click', () => {
+        isOpen = false;
+        fabMenu.classList.add('opacity-0', 'scale-95', 'pointer-events-none');
+        fabMenu.classList.remove('opacity-100', 'scale-100');
+        fabIcon.style.transform = 'rotate(0deg)';
+      });
+    });
+  </script>
+</body>
+
+</html>
